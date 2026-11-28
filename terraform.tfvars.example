@@ -1,0 +1,13 @@
+aws_region      = "ap-south-1"
+project_name    = "tanay-terraform"
+environment     = "dev"
+instance_type   = "t3.micro"
+key_name        = ""
+admin_cidr      = ""
+enable_ssh      = false
+enable_nat_gateway = true
+
+website_title   = "Terraform: Infrastructure as Code"
+
+# For a user-supplied DB password, set this in a local untracked tfvars file.
+# db_password = "replace-with-a-strong-secret"
